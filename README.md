@@ -144,7 +144,8 @@ pip install -r requirements.txt
 bash scripts/daily_cfb_scraper.sh -s 2022 -e 2022
 ```
 
-The second line pulls, collects, commits and **pushes to `main`**.
+The second line pulls, collects, commits and **pushes the branch you are on**. Run it from `main`. It also sets this clone's
+git user to "Github Action".
 
 ## **The SportsDataverse**
 
